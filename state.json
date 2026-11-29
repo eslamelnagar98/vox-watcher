@@ -863,11 +863,11 @@
           "Experience": "Standard",
           "Date": "2026-12-23",
           "Time": "23:00:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-11-29T18:30:41.288679+00:00"
+          "SeatsAlertedAt": "2026-11-29T19:05:40.3541467+00:00"
         }
       }
     },
