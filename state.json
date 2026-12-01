@@ -761,11 +761,10 @@
           "Experience": "Standard",
           "Date": "2026-12-20",
           "Time": "23:00:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-01T03:10:39.4753383+00:00",
           "SeatsAlertedAt": "2026-12-01T01:30:35.36277+00:00"
         },
         "0047-277001": {
@@ -785,11 +784,10 @@
           "Experience": "Standard",
           "Date": "2026-12-21",
           "Time": "19:15:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-01T03:10:39.4753383+00:00",
           "SeatsAlertedAt": "2026-12-01T03:05:37.7951888+00:00"
         },
         "0047-277003": {
@@ -798,11 +796,10 @@
           "Experience": "Standard",
           "Date": "2026-12-21",
           "Time": "23:00:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-01T03:10:39.4753383+00:00",
           "SeatsAlertedAt": "2026-12-01T03:05:37.7951888+00:00"
         },
         "0047-277005": {
@@ -835,11 +832,10 @@
           "Experience": "Standard",
           "Date": "2026-12-22",
           "Time": "23:00:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-01T03:10:39.4753383+00:00",
           "SeatsAlertedAt": "2026-12-01T02:00:44.156961+00:00"
         },
         "0047-277009": {
