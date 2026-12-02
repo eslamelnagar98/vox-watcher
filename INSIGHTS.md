@@ -34,4 +34,4 @@ Note: the watcher checks about every 2 to 3 minutes, so each time is accurate to
 | Experience | Sell-outs | Median minutes bookable | Fastest |
 |---|---|---|---|
 | GOLD | 111 | 895 | 17 |
-| Standard | 104 | 4429 | 50 |
+| Standard | 105 | 4604 | 50 |
