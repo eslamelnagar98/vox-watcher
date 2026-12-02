@@ -17,7 +17,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `hadoota-arabic` | (Arabic) Hadoota |
 | `lela-bazit-khalis-arabic` | (Arabic) Lela Bazit Khalis |
 | `matloub-3a2eleyain-arabic` | (Arabic) Matloub 3a2eleyain |
-| `sophia-arabic` | (Arabic) Sophia |
 | `travellers-hell-arabic` | (Arabic) Traveller's Hell |
 | `wala-kan-ala-el-bal-arabic` | (Arabic) Wala Kan Ala El-Bal |
 | `avengers-doomsday` | Avengers: Doomsday |
