@@ -16,10 +16,6 @@
   ],
   "Movies": [
     {
-      "Slug": "crypto-arabic",
-      "Name": "(Arabic) Crypto"
-    },
-    {
       "Slug": "hadoota-arabic",
       "Name": "(Arabic) Hadoota"
     },
