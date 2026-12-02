@@ -33,5 +33,4 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `paper-tiger` | Paper Tiger |
 | `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
-| `the-odyssey` | The Odyssey |
 | `you-can-see-everything` | You Can See Everything |
