@@ -29,7 +29,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `hexed` | Hexed |
 | `how-to-rob-a-bank` | How to Rob a Bank |
 | `i-play-rocky` | I Play Rocky |
-| `paper-tiger` | Paper Tiger |
 | `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
 | `you-can-see-everything` | You Can See Everything |
