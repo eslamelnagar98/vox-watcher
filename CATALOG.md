@@ -31,4 +31,5 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `i-play-rocky` | I Play Rocky |
 | `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
+| `violent-night-2` | Violent Night 2 |
 | `you-can-see-everything` | You Can See Everything |
