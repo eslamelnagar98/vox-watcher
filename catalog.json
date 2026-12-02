@@ -36,6 +36,10 @@
       "Name": "(Arabic) Sophia"
     },
     {
+      "Slug": "travellers-hell-arabic",
+      "Name": "(Arabic) Traveller\u0027s Hell"
+    },
+    {
       "Slug": "wala-kan-ala-el-bal-arabic",
       "Name": "(Arabic) Wala Kan Ala El-Bal"
     },
@@ -76,12 +80,24 @@
       "Name": "I Play Rocky"
     },
     {
+      "Slug": "maserati-the-brothers",
+      "Name": "Maserati: The Brothers"
+    },
+    {
+      "Slug": "spider-man-brand-new-brand-new-day",
+      "Name": "Spider-Man: (Brand New) Brand New Day"
+    },
+    {
       "Slug": "the-cat-in-the-hat",
       "Name": "The Cat In The Hat"
     },
     {
       "Slug": "the-hunger-games-sunrise-on-the-reaping",
       "Name": "The Hunger Games: Sunrise on the Reaping"
+    },
+    {
+      "Slug": "violent-night-2",
+      "Name": "Violent Night 2"
     },
     {
       "Slug": "you-can-see-everything",
