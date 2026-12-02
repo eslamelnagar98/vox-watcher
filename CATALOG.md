@@ -20,7 +20,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `matloub-3a2eleyain-arabic` | (Arabic) Matloub 3a2eleyain |
 | `sophia-arabic` | (Arabic) Sophia |
 | `wala-kan-ala-el-bal-arabic` | (Arabic) Wala Kan Ala El-Bal |
-| `godzilla-minus-zero-japanese` | (Japanese) Godzilla Minus Zero |
 | `avengers-doomsday` | Avengers: Doomsday |
 | `avengers-doomsday-infinity-vision` | Avengers: Doomsday (Infinity Vision) |
 | `bts-world-tour-arirang-in-jakarta-live-viewing` | BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING |
