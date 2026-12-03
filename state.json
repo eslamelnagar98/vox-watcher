@@ -825,10 +825,11 @@
           "Experience": "Standard",
           "Date": "2026-12-22",
           "Time": "19:15:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
+          "SoldOutAt": "2026-12-03T00:05:38.1053538+00:00",
           "SeatsAlertedAt": "2026-12-02T15:45:36.685867+00:00"
         },
         "0047-277007": {
@@ -6147,6 +6148,13 @@
       "Experience": "Standard",
       "Date": "2026-12-23",
       "MinutesBookable": 9229
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "Standard",
+      "Date": "2026-12-22",
+      "MinutesBookable": 9269
     }
   ],
   "PendingAlerts": []
