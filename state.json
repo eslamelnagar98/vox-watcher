@@ -766,11 +766,10 @@
           "Experience": "Standard",
           "Date": "2026-12-20",
           "Time": "23:00:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-03T19:35:38.672996+00:00",
           "SeatsAlertedAt": "2026-12-03T19:25:43.1303344+00:00"
         },
         "0047-277001": {
