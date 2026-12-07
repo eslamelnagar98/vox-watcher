@@ -852,12 +852,11 @@
           "Experience": "Standard",
           "Date": "2026-12-23",
           "Time": "15:30:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-07T08:15:23.0468575+00:00",
-          "SeatsAlertedAt": "2026-12-06T19:42:33.7117735+00:00"
+          "SeatsAlertedAt": "2026-12-07T09:05:37.5663812+00:00"
         },
         "0047-277010": {
           "Movie": "Avengers: Doomsday",
@@ -865,11 +864,10 @@
           "Experience": "Standard",
           "Date": "2026-12-23",
           "Time": "19:15:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-07T08:35:28.8300673+00:00",
           "SeatsAlertedAt": "2026-12-07T07:05:28.6709384+00:00"
         },
         "0047-277011": {
