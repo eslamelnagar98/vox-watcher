@@ -779,11 +779,10 @@
           "Experience": "Standard",
           "Date": "2026-12-21",
           "Time": "15:30:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-07T06:20:26.7124379+00:00",
           "SeatsAlertedAt": "2026-12-07T06:15:45.4465292+00:00"
         },
         "0047-277002": {
