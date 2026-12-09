@@ -4469,10 +4469,8 @@
     "you-can-see-everything"
   ],
   "Health": {
-    "ConsecutiveFailures": 1,
-    "FirstFailureAt": "2026-12-09T01:07:58.5489005+00:00",
-    "Alerted": false,
-    "LastError": "VOX answered 403  for /showtimes?c=city-centre-almaza\u0026m=avengers-doomsday\u0026d=20261218 (browser)"
+    "ConsecutiveFailures": 0,
+    "Alerted": false
   },
   "Openings": [
     {
