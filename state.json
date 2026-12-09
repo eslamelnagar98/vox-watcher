@@ -501,11 +501,10 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "15:00:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
-          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-08T23:25:31.243303+00:00"
         },
         "0047-276948": {
