@@ -424,10 +424,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-20",
           "Time": "15:00:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-276933": {
@@ -474,10 +475,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "22:30:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-276946": {
@@ -486,10 +488,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "18:45:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-276947": {
@@ -498,10 +501,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "15:00:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-08T23:25:31.243303+00:00"
         },
         "0047-276948": {
@@ -510,10 +514,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "15:30:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-276950": {
@@ -522,10 +527,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "23:00:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-276951": {
@@ -534,10 +540,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "19:15:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-276960": {
@@ -737,11 +744,10 @@
           "Experience": "Standard",
           "Date": "2026-12-20",
           "Time": "15:30:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-09T01:15:31.9859892+00:00",
           "SeatsAlertedAt": "2026-12-08T23:25:31.243303+00:00"
         },
         "0047-276998": {
@@ -849,10 +855,11 @@
           "Experience": "Standard",
           "Date": "2026-12-23",
           "Time": "15:30:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-277010": {
@@ -861,10 +868,11 @@
           "Experience": "Standard",
           "Date": "2026-12-23",
           "Time": "19:15:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
+          "SoldOutAt": "2026-12-09T02:01:36.023965+00:00",
           "SeatsAlertedAt": "2026-12-09T01:25:32.7039649+00:00"
         },
         "0047-277011": {
@@ -7267,6 +7275,69 @@
       "Experience": "Standard",
       "Date": "2026-12-23",
       "MinutesBookable": 18019
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-20",
+      "MinutesBookable": 17381
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-21",
+      "MinutesBookable": 17381
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-21",
+      "MinutesBookable": 17381
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-21",
+      "MinutesBookable": 17381
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-21",
+      "MinutesBookable": 17381
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-21",
+      "MinutesBookable": 17381
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-21",
+      "MinutesBookable": 17381
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "Standard",
+      "Date": "2026-12-23",
+      "MinutesBookable": 18025
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "Standard",
+      "Date": "2026-12-23",
+      "MinutesBookable": 18025
     }
   ],
   "PendingAlerts": []
