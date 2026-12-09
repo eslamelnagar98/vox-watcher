@@ -795,10 +795,11 @@
           "Experience": "Standard",
           "Date": "2026-12-21",
           "Time": "19:15:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
+          "SoldOutAt": "2026-12-09T15:05:34.1419606+00:00",
           "SeatsAlertedAt": "2026-12-09T13:25:31.6199787+00:00"
         },
         "0047-277003": {
@@ -831,10 +832,11 @@
           "Experience": "Standard",
           "Date": "2026-12-22",
           "Time": "19:15:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
+          "SoldOutAt": "2026-12-09T15:05:34.1419606+00:00",
           "SeatsAlertedAt": "2026-12-09T15:00:45.2777475+00:00"
         },
         "0047-277007": {
@@ -4476,10 +4478,8 @@
     "you-can-see-everything"
   ],
   "Health": {
-    "ConsecutiveFailures": 2,
-    "FirstFailureAt": "2026-12-09T15:02:30.9381614+00:00",
-    "Alerted": false,
-    "LastError": "VOX answered 403  for /showtimes (browser)"
+    "ConsecutiveFailures": 0,
+    "Alerted": false
   },
   "Openings": [
     {
@@ -7477,6 +7477,20 @@
       "Experience": "Standard",
       "Date": "2026-12-22",
       "MinutesBookable": 18799.1
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "Standard",
+      "Date": "2026-12-21",
+      "MinutesBookable": 18809
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "Standard",
+      "Date": "2026-12-22",
+      "MinutesBookable": 18809
     }
   ],
   "PendingAlerts": []
