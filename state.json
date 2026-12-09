@@ -501,10 +501,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-21",
           "Time": "15:00:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-27T00:20:36.0697174+00:00",
+          "SoldOutAt": "2026-12-09T14:26:15.3231937+00:00",
           "SeatsAlertedAt": "2026-12-09T12:30:31.7501242+00:00"
         },
         "0047-276948": {
@@ -4444,6 +4445,7 @@
     }
   },
   "KnownMovies": [
+    "above-the-below",
     "avengers-doomsday",
     "avengers-doomsday-infinity-vision",
     "bts-world-tour-arirang-in-jakarta-live-viewing",
@@ -4452,6 +4454,7 @@
     "ebenezer",
     "focker-in-law",
     "godzilla-minus-zero-japanese",
+    "grin",
     "hadoota-arabic",
     "hexed",
     "how-to-rob-a-bank",
@@ -4466,6 +4469,7 @@
     "the-cat-in-the-hat-arabic",
     "the-hunger-games-sunrise-on-the-reaping",
     "the-odyssey",
+    "the-odyssey-re-release",
     "travellers-hell-arabic",
     "violent-night-2",
     "wala-kan-ala-el-bal-arabic",
@@ -7443,6 +7447,13 @@
       "Experience": "Standard",
       "Date": "2026-12-21",
       "MinutesBookable": 18714
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-21",
+      "MinutesBookable": 18125.7
     }
   ],
   "PendingAlerts": []
