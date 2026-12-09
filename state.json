@@ -741,11 +741,10 @@
           "Experience": "Standard",
           "Date": "2026-12-20",
           "Time": "15:30:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-11-26T13:36:35.7870605+00:00",
           "OpenedAt": "2026-11-26T13:36:35.7870605+00:00",
-          "SoldOutAt": "2026-12-09T00:00:48.5578097+00:00",
           "SeatsAlertedAt": "2026-12-08T23:25:31.243303+00:00"
         },
         "0047-276998": {
@@ -4470,8 +4469,10 @@
     "you-can-see-everything"
   ],
   "Health": {
-    "ConsecutiveFailures": 0,
-    "Alerted": false
+    "ConsecutiveFailures": 1,
+    "FirstFailureAt": "2026-12-09T01:07:58.5489005+00:00",
+    "Alerted": false,
+    "LastError": "VOX answered 403  for /showtimes?c=city-centre-almaza\u0026m=avengers-doomsday\u0026d=20261218 (browser)"
   },
   "Openings": [
     {
