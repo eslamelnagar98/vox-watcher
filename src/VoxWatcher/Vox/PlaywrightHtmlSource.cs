@@ -59,7 +59,9 @@ public sealed class PlaywrightHtmlSource(RequestPacer pacer, string timeZone, st
                     if (!transient) throw new VoxSiteException(failure);
                 }
             }
-            catch (PlaywrightException ex)
+            // A slow VOX answer throws TimeoutException, which is not a PlaywrightException. Without this,
+            // one slow page crashed the whole run (exit code 134) and skipped the retries and the state save.
+            catch (Exception ex) when (ex is PlaywrightException or System.TimeoutException && !ct.IsCancellationRequested)
             {
                 failure = $"Browser could not load {url.PathAndQuery} ({ex.GetType().Name}: {FirstLine(ex.Message)})";
 
