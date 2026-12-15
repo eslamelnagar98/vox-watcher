@@ -26,11 +26,9 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `dune-part-two-re-release` | Dune: Part Two (Re-Release) |
 | `ebenezer` | Ebenezer |
 | `focker-in-law` | Focker In-Law |
-| `grin` | Grin |
 | `hexed` | Hexed |
 | `jumbo` | Jumbo |
 | `spider-man-brand-new-brand-new-day` | Spider-Man: (Brand New) Brand New Day |
 | `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
-| `the-odyssey-re-release` | The Odyssey (Re-Release) |
 | `violent-night-2` | Violent Night 2 |
