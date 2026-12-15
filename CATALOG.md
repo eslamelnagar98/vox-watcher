@@ -27,7 +27,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `focker-in-law` | Focker In-Law |
 | `hexed` | Hexed |
 | `jumbo` | Jumbo |
-| `spider-man-brand-new-brand-new-day` | Spider-Man: (Brand New) Brand New Day |
 | `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
 | `violent-night-2` | Violent Night 2 |
