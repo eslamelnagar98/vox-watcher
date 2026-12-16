@@ -22,7 +22,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `avengers-doomsday-infinity-vision` | Avengers: Doomsday (Infinity Vision) |
 | `bts-world-tour-arirang-in-jakarta-live-viewing` | BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING |
 | `dune-part-three` | Dune: Part Three |
-| `ebenezer` | Ebenezer |
 | `hexed` | Hexed |
 | `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
