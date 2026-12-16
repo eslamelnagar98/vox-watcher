@@ -23,7 +23,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `bts-world-tour-arirang-in-jakarta-live-viewing` | BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING |
 | `dune-part-three` | Dune: Part Three |
 | `ebenezer` | Ebenezer |
-| `focker-in-law` | Focker In-Law |
 | `hexed` | Hexed |
 | `jumbo` | Jumbo |
 | `the-cat-in-the-hat` | The Cat In The Hat |
