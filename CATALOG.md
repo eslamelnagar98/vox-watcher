@@ -24,7 +24,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `dune-part-three` | Dune: Part Three |
 | `ebenezer` | Ebenezer |
 | `hexed` | Hexed |
-| `jumbo` | Jumbo |
 | `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
 | `violent-night-2` | Violent Night 2 |
