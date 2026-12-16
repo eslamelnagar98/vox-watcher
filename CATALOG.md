@@ -24,4 +24,3 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `dune-part-three` | Dune: Part Three |
 | `hexed` | Hexed |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
-| `violent-night-2` | Violent Night 2 |
