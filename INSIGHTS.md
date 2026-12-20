@@ -6,8 +6,8 @@ This file is rebuilt by the watcher. Times are in Africa/Cairo.
 
 | Watch | Dates listed | Showtimes | Bookable now | Listed, not bookable |
 |---|---|---|---|---|
-| Doomsday at Almaza | none | 36 | 2 | 34 |
-| Dune IMAX weekend evenings | none | 12 | 12 | 0 |
+| Doomsday at Almaza | none | 27 | 2 | 25 |
+| Dune IMAX weekend evenings | none | 9 | 9 | 0 |
 
 ## When does VOX open bookings?
 
