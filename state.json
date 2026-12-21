@@ -3806,10 +3806,8 @@
     "you-can-see-everything"
   ],
   "Health": {
-    "ConsecutiveFailures": 4,
-    "FirstFailureAt": "2026-12-21T03:20:40.5041408+00:00",
-    "Alerted": false,
-    "LastError": "VOX answered 403  for /showtimes (browser)"
+    "ConsecutiveFailures": 0,
+    "Alerted": false
   },
   "Openings": [
     {
