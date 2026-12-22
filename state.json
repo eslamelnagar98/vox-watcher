@@ -305,7 +305,9 @@
       }
     },
     "dune-imax-weekend-evenings": {
-      "Dates": [],
+      "Dates": [
+        "2026-12-24"
+      ],
       "Sessions": {
         "0047-276763": {
           "Movie": "Dune: Part Three",
@@ -372,6 +374,28 @@
           "EverBookable": true,
           "FirstSeen": "2026-11-26T18:29:58.67078+00:00",
           "OpenedAt": "2026-11-26T18:29:58.67078+00:00"
+        },
+        "0047-281681": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-24",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-22T12:10:36.0198557+00:00",
+          "OpenedAt": "2026-12-22T12:10:36.0198557+00:00"
+        },
+        "0047-281682": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-24",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-22T12:10:36.0198557+00:00",
+          "OpenedAt": "2026-12-22T12:10:36.0198557+00:00"
         }
       }
     },
@@ -3657,10 +3681,8 @@
     "you-can-see-everything"
   ],
   "Health": {
-    "ConsecutiveFailures": 2,
-    "FirstFailureAt": "2026-12-22T12:05:36.5771283+00:00",
-    "Alerted": false,
-    "LastError": "VOX answered 403  for /showtimes (browser)"
+    "ConsecutiveFailures": 0,
+    "Alerted": false
   },
   "Openings": [
     {
@@ -3736,6 +3758,15 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20"
+      ]
+    },
+    {
+      "At": "2026-12-22T12:10:36.0198557+00:00",
+      "Watch": "Dune IMAX weekend evenings",
+      "Movie": "Dune: Part Three",
+      "Sessions": 2,
+      "Dates": [
+        "2026-12-24"
       ]
     }
   ],
