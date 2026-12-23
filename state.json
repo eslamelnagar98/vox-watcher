@@ -371,6 +371,17 @@
           "EverBookable": true,
           "FirstSeen": "2026-12-22T12:10:36.0198557+00:00",
           "OpenedAt": "2026-12-22T12:10:36.0198557+00:00"
+        },
+        "0047-281683": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-24",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T12:12:34.7844213+00:00",
+          "OpenedAt": "2026-12-23T12:12:34.7844213+00:00"
         }
       }
     },
@@ -3775,6 +3786,15 @@
       "At": "2026-12-22T22:35:31.2753884+00:00",
       "Watch": "Doomsday at Almaza",
       "Movie": "Avengers: Doomsday",
+      "Sessions": 1,
+      "Dates": [
+        "2026-12-24"
+      ]
+    },
+    {
+      "At": "2026-12-23T12:12:34.7844213+00:00",
+      "Watch": "Dune IMAX weekend evenings",
+      "Movie": "Dune: Part Three",
       "Sessions": 1,
       "Dates": [
         "2026-12-24"
