@@ -14,11 +14,14 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 
 | Slug | Title |
 |---|---|
+| `al-deif-11-arabic` | (Arabic) Al Deif 11 |
 | `hadoota-arabic` | (Arabic) Hadoota |
 | `lela-bazit-khalis-arabic` | (Arabic) Lela Bazit Khalis |
 | `matloub-3a2eleyain-arabic` | (Arabic) Matloub 3a2eleyain |
 | `the-angry-birds-movie-3-arabic` | (Arabic) The Angry Birds Movie 3 |
 | `wala-kan-ala-el-bal-arabic` | (Arabic) Wala Kan Ala El-Bal |
+| `king-hindi` | (Hindi) King |
+| `a-mouse-hunt-for-christmas` | A Mouse Hunt For Christmas |
 | `avengers-doomsday` | Avengers: Doomsday |
 | `avengers-doomsday-infinity-vision` | Avengers: Doomsday (Infinity Vision) |
 | `bts-world-tour-arirang-in-jakarta-live-viewing` | BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING |

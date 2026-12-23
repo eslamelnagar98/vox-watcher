@@ -16,6 +16,10 @@
   ],
   "Movies": [
     {
+      "Slug": "al-deif-11-arabic",
+      "Name": "(Arabic) Al Deif 11"
+    },
+    {
       "Slug": "hadoota-arabic",
       "Name": "(Arabic) Hadoota"
     },
@@ -34,6 +38,14 @@
     {
       "Slug": "wala-kan-ala-el-bal-arabic",
       "Name": "(Arabic) Wala Kan Ala El-Bal"
+    },
+    {
+      "Slug": "king-hindi",
+      "Name": "(Hindi) King"
+    },
+    {
+      "Slug": "a-mouse-hunt-for-christmas",
+      "Name": "A Mouse Hunt For Christmas"
     },
     {
       "Slug": "avengers-doomsday",
