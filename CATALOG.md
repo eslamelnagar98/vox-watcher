@@ -26,5 +26,4 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `hexed` | Hexed |
 | `jumanji-open-world` | Jumanji: Open World |
 | `the-angry-birds-movie-3` | The Angry Birds Movie 3 |
-| `the-cat-in-the-hat` | The Cat In The Hat |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
