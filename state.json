@@ -336,7 +336,13 @@
     },
     "dune-imax-weekend-evenings": {
       "Dates": [
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
       ],
       "Sessions": {
         "0047-276767": {
@@ -404,6 +410,204 @@
           "EverBookable": true,
           "FirstSeen": "2026-12-23T12:12:34.7844213+00:00",
           "OpenedAt": "2026-12-23T12:12:34.7844213+00:00"
+        },
+        "0047-281685": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-25",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281686": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-25",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281687": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-25",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281689": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-26",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281690": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-26",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281691": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-26",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281693": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-27",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281694": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-27",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281695": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-27",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281697": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-28",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281698": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-28",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281699": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-28",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281701": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-29",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281702": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-29",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281703": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-29",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281705": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-30",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281706": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-30",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
+        },
+        "0047-281707": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-30",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T13:10:35.755265+00:00",
+          "OpenedAt": "2026-12-23T13:10:35.755265+00:00"
         }
       }
     },
@@ -3830,6 +4034,20 @@
       "Sessions": 2,
       "Dates": [
         "2026-12-24"
+      ]
+    },
+    {
+      "At": "2026-12-23T13:10:35.755265+00:00",
+      "Watch": "Dune IMAX weekend evenings",
+      "Movie": "Dune: Part Three",
+      "Sessions": 18,
+      "Dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27",
+        "2026-12-28",
+        "2026-12-29",
+        "2026-12-30"
       ]
     }
   ],

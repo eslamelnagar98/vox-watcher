@@ -7,23 +7,24 @@ This file is rebuilt by the watcher. Times are in Africa/Cairo.
 | Watch | Dates listed | Showtimes | Bookable now | Listed, not bookable |
 |---|---|---|---|---|
 | Doomsday at Almaza | 24 Dec | 22 | 14 | 8 |
-| Dune IMAX weekend evenings | 24 Dec | 6 | 6 | 0 |
+| Dune IMAX weekend evenings | 24 Dec, 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec, 30 Dec | 24 | 24 | 0 |
 
 ## When does VOX open bookings?
 
-**Most common:** Wednesdays, between 00:00 and 14:59 (5 of 13 openings).
+**Most common:** Wednesdays, between 00:00 and 15:59 (6 of 14 openings).
 
 Note: the watcher checks about every 2 to 3 minutes, so each time is accurate to a few minutes.
 
 | Day | Openings |
 |---|---|
-| Wednesday | 5 |
+| Wednesday | 6 |
 | Thursday | 3 |
 | Friday | 3 |
 | Tuesday | 2 |
 
 | Detected at | Movie | Showtimes opened | For dates |
 |---|---|---|---|
+| Wed 23 Dec 2026 15:10 | Dune: Part Three | 18 | 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec, 30 Dec |
 | Wed 23 Dec 2026 14:15 | Avengers: Doomsday | 2 | 24 Dec |
 | Wed 23 Dec 2026 14:12 | Dune: Part Three | 1 | 24 Dec |
 | Wed 23 Dec 2026 00:35 | Avengers: Doomsday | 1 | 24 Dec |
