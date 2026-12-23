@@ -233,11 +233,10 @@
           "Experience": "GOLD",
           "Date": "2026-12-24",
           "Time": "18:45:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-12-22T22:07:39.61625+00:00",
           "OpenedAt": "2026-12-22T22:35:31.2753884+00:00",
-          "SoldOutAt": "2026-12-23T12:35:39.1887544+00:00",
           "SeatsAlertedAt": "2026-12-23T12:15:36.6533705+00:00"
         },
         "0047-282141": {
@@ -3883,6 +3882,8 @@
     "paper-tiger",
     "sophia-arabic",
     "spider-man-brand-new-brand-new-day",
+    "the-angry-birds-movie-3",
+    "the-angry-birds-movie-3-arabic",
     "the-cat-in-the-hat",
     "the-cat-in-the-hat-arabic",
     "the-hunger-games-sunrise-on-the-reaping",
