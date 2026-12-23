@@ -2,7 +2,7 @@
   "Watches": {
     "doomsday-at-almaza": {
       "Dates": [
-        "2026-12-25"
+        "2026-12-24"
       ],
       "Sessions": {
         "0047-281762": {
@@ -224,6 +224,7 @@
     },
     "dune-imax-weekend-evenings": {
       "Dates": [
+        "2026-12-24",
         "2026-12-25",
         "2026-12-26",
         "2026-12-27",
@@ -264,6 +265,39 @@
           "EverBookable": true,
           "FirstSeen": "2026-12-23T12:12:34.7844213+00:00",
           "OpenedAt": "2026-12-23T12:12:34.7844213+00:00"
+        },
+        "0047-281685": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-25",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T22:05:29.7298408+00:00",
+          "OpenedAt": "2026-12-23T22:05:29.7298408+00:00"
+        },
+        "0047-281686": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-25",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T22:05:29.7298408+00:00",
+          "OpenedAt": "2026-12-23T22:05:29.7298408+00:00"
+        },
+        "0047-281687": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-25",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-23T22:05:29.7298408+00:00",
+          "OpenedAt": "2026-12-23T22:05:29.7298408+00:00"
         },
         "0047-281689": {
           "Movie": "Dune: Part Three",
@@ -3874,6 +3908,15 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30"
+      ]
+    },
+    {
+      "At": "2026-12-23T22:05:29.7298408+00:00",
+      "Watch": "Dune IMAX weekend evenings",
+      "Movie": "Dune: Part Three",
+      "Sessions": 3,
+      "Dates": [
+        "2026-12-25"
       ]
     }
   ],
