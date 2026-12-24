@@ -10,18 +10,6 @@
         "2026-12-30"
       ],
       "Sessions": {
-        "0047-281765": {
-          "Movie": "Avengers: Doomsday",
-          "Cinema": "City Centre Almaza",
-          "Experience": "Standard",
-          "Date": "2026-12-24",
-          "Time": "23:15:00",
-          "Bookable": false,
-          "EverBookable": true,
-          "FirstSeen": "2026-12-22T22:07:39.61625+00:00",
-          "OpenedAt": "2026-12-22T22:07:39.61625+00:00",
-          "SeatsAlertedAt": "2026-12-24T20:07:50.8289722+00:00"
-        },
         "0047-281766": {
           "Movie": "Avengers: Doomsday",
           "Cinema": "City Centre Almaza",
@@ -501,10 +489,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-25",
           "Time": "18:45:00",
-          "Bookable": true,
+          "Bookable": false,
           "EverBookable": true,
           "FirstSeen": "2026-12-24T12:15:37.7991824+00:00",
-          "OpenedAt": "2026-12-24T12:15:37.7991824+00:00"
+          "OpenedAt": "2026-12-24T12:15:37.7991824+00:00",
+          "SoldOutAt": "2026-12-24T22:00:39.4000845+00:00"
         },
         "0047-282121": {
           "Movie": "Avengers: Doomsday",
@@ -1130,17 +1119,6 @@
         "2026-12-30"
       ],
       "Sessions": {
-        "0047-281683": {
-          "Movie": "Dune: Part Three",
-          "Cinema": "City Centre Almaza",
-          "Experience": "IMAX",
-          "Date": "2026-12-24",
-          "Time": "23:00:00",
-          "Bookable": true,
-          "EverBookable": true,
-          "FirstSeen": "2026-12-23T12:12:34.7844213+00:00",
-          "OpenedAt": "2026-12-23T12:12:34.7844213+00:00"
-        },
         "0047-281685": {
           "Movie": "Dune: Part Three",
           "Cinema": "City Centre Almaza",
@@ -8155,6 +8133,13 @@
       "Experience": "GOLD",
       "Date": "2026-12-25",
       "MinutesBookable": 544.9
+    },
+    {
+      "Movie": "Avengers: Doomsday",
+      "Cinema": "City Centre Almaza",
+      "Experience": "GOLD",
+      "Date": "2026-12-25",
+      "MinutesBookable": 585
     }
   ],
   "PendingAlerts": []
