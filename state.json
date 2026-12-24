@@ -110,12 +110,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-24",
           "Time": "15:00:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-12-22T22:07:39.61625+00:00",
           "OpenedAt": "2026-12-22T22:07:39.61625+00:00",
-          "SoldOutAt": "2026-12-24T07:45:33.8129691+00:00",
-          "SeatsAlertedAt": "2026-12-24T03:15:34.7020529+00:00"
+          "SeatsAlertedAt": "2026-12-24T08:20:29.8236893+00:00"
         },
         "0047-282114": {
           "Movie": "Avengers: Doomsday",
@@ -3757,10 +3756,8 @@
     "you-can-see-everything"
   ],
   "Health": {
-    "ConsecutiveFailures": 2,
-    "FirstFailureAt": "2026-12-24T08:15:42.9274893+00:00",
-    "Alerted": false,
-    "LastError": "VOX answered 403  for /showtimes (browser)"
+    "ConsecutiveFailures": 0,
+    "Alerted": false
   },
   "Openings": [
     {
