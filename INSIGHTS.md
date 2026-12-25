@@ -47,6 +47,6 @@ Note: the watcher checks about every 2 to 3 minutes, so each time is accurate to
 
 | Experience | Sell-outs | Median minutes bookable | Fastest |
 |---|---|---|---|
-| GOLD | 195 | 1275 | 5 |
+| GOLD | 196 | 1280 | 5 |
 | IMAX | 2 | 2188 | 1775 |
 | Standard | 302 | 10234 | 50 |
