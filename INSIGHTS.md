@@ -49,4 +49,4 @@ Note: the watcher checks about every 2 to 3 minutes, so each time is accurate to
 |---|---|---|---|
 | GOLD | 194 | 1263 | 5 |
 | IMAX | 2 | 2188 | 1775 |
-| Standard | 296 | 10335 | 50 |
+| Standard | 297 | 10301 | 50 |
