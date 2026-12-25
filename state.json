@@ -8166,26 +8166,5 @@
       "MinutesBookable": 1352.2
     }
   ],
-  "PendingAlerts": [
-    {
-      "Title": "Seats are back: Avengers: Doomsday",
-      "Message": "Seats were released on sessions that were sold out.\nFri 25 Dec | CC Almaza | Standard: 11:15pm (seats back)",
-      "Priority": 5,
-      "Tags": [
-        "rotating_light",
-        "admission_tickets"
-      ],
-      "Click": "https://egy.voxcinemas.com/booking/0047-281769",
-      "Actions": [
-        {
-          "Label": "Book Fri 25 11:15pm",
-          "Url": "https://egy.voxcinemas.com/booking/0047-281769"
-        },
-        {
-          "Label": "All showtimes",
-          "Url": "https://egy.voxcinemas.com/showtimes?c=city-centre-almaza\u0026m=avengers-doomsday\u0026d=20261225"
-        }
-      ]
-    }
-  ]
+  "PendingAlerts": []
 }
