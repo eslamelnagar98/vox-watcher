@@ -6,7 +6,7 @@ This file is rebuilt by the watcher. Times are in Africa/Cairo.
 
 | Watch | Dates listed | Showtimes | Bookable now | Listed, not bookable |
 |---|---|---|---|---|
-| Doomsday at Almaza | 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec, 30 Dec | 82 | 79 | 3 |
+| Doomsday at Almaza | 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec, 30 Dec | 82 | 81 | 1 |
 | Dune IMAX weekend evenings | 25 Dec, 26 Dec, 27 Dec, 28 Dec, 29 Dec, 30 Dec | 16 | 16 | 0 |
 
 ## When does VOX open bookings?
