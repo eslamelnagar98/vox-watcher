@@ -242,18 +242,6 @@
           "FirstSeen": "2026-12-24T12:15:37.7991824+00:00",
           "OpenedAt": "2026-12-24T12:15:37.7991824+00:00"
         },
-        "0047-281797": {
-          "Movie": "Avengers: Doomsday",
-          "Cinema": "City Centre Almaza",
-          "Experience": "Standard",
-          "Date": "2026-12-25",
-          "Time": "23:00:00",
-          "Bookable": true,
-          "EverBookable": true,
-          "FirstSeen": "2026-12-24T12:15:37.7991824+00:00",
-          "OpenedAt": "2026-12-24T12:15:37.7991824+00:00",
-          "SeatsAlertedAt": "2026-12-25T19:45:33.3784064+00:00"
-        },
         "0047-281799": {
           "Movie": "Avengers: Doomsday",
           "Cinema": "City Centre Almaza",
@@ -991,7 +979,6 @@
     },
     "dune-imax-weekend-evenings": {
       "Dates": [
-        "2026-12-25",
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
