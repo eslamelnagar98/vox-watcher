@@ -196,6 +196,17 @@
           "FirstSeen": "2026-12-24T12:15:37.7991824+00:00",
           "OpenedAt": "2026-12-24T12:15:37.7991824+00:00"
         },
+        "0047-281801": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "Standard",
+          "Date": "2026-12-26",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-26T21:20:37.4190467+00:00",
+          "OpenedAt": "2026-12-26T21:20:37.4190467+00:00"
+        },
         "0047-281803": {
           "Movie": "Avengers: Doomsday",
           "Cinema": "City Centre Almaza",
@@ -812,7 +823,6 @@
     },
     "dune-imax-weekend-evenings": {
       "Dates": [
-        "2026-12-26",
         "2026-12-27",
         "2026-12-28",
         "2026-12-29",
@@ -4511,6 +4521,15 @@
       "Dates": [
         "2026-12-26"
       ]
+    },
+    {
+      "At": "2026-12-26T21:20:37.4190467+00:00",
+      "Watch": "Doomsday at Almaza",
+      "Movie": "Avengers: Doomsday",
+      "Sessions": 1,
+      "Dates": [
+        "2026-12-26"
+      ]
     }
   ],
   "SellOuts": [
@@ -8015,5 +8034,26 @@
       "MinutesBookable": 2777.1
     }
   ],
-  "PendingAlerts": []
+  "PendingAlerts": [
+    {
+      "Title": "BOOK NOW: Avengers: Doomsday",
+      "Message": "1 showtime(s) just became bookable. Be quick.\nSat 26 Dec | CC Almaza | Standard: 11:00pm",
+      "Priority": 5,
+      "Tags": [
+        "rotating_light",
+        "admission_tickets"
+      ],
+      "Click": "https://egy.voxcinemas.com/booking/0047-281801",
+      "Actions": [
+        {
+          "Label": "Book Sat 26 11:00pm",
+          "Url": "https://egy.voxcinemas.com/booking/0047-281801"
+        },
+        {
+          "Label": "All showtimes",
+          "Url": "https://egy.voxcinemas.com/showtimes?c=city-centre-almaza\u0026m=avengers-doomsday\u0026d=20261226"
+        }
+      ]
+    }
+  ]
 }
