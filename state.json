@@ -729,17 +729,6 @@
         "2026-12-30"
       ],
       "Sessions": {
-        "0047-281693": {
-          "Movie": "Dune: Part Three",
-          "Cinema": "City Centre Almaza",
-          "Experience": "IMAX",
-          "Date": "2026-12-27",
-          "Time": "16:00:00",
-          "Bookable": true,
-          "EverBookable": true,
-          "FirstSeen": "2026-12-25T22:12:32.1605006+00:00",
-          "OpenedAt": "2026-12-25T22:12:32.1605006+00:00"
-        },
         "0047-281694": {
           "Movie": "Dune: Part Three",
           "Cinema": "City Centre Almaza",
