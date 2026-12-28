@@ -167,11 +167,11 @@
           "Experience": "GOLD",
           "Date": "2026-12-28",
           "Time": "22:45:00",
-          "Bookable": false,
+          "Bookable": true,
           "EverBookable": true,
           "FirstSeen": "2026-12-24T12:15:37.7991824+00:00",
           "OpenedAt": "2026-12-24T12:15:37.7991824+00:00",
-          "SoldOutAt": "2026-12-28T18:40:31.4304371+00:00"
+          "SeatsAlertedAt": "2026-12-28T18:50:37.8726412+00:00"
         },
         "0047-282133": {
           "Movie": "Avengers: Doomsday",
