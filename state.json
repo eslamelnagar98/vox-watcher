@@ -400,6 +400,7 @@
     },
     "dune-imax-weekend-evenings": {
       "Dates": [
+        "2026-12-29",
         "2026-12-30"
       ],
       "Sessions": {
@@ -435,6 +436,39 @@
           "EverBookable": true,
           "FirstSeen": "2026-12-27T22:05:35.0833615+00:00",
           "OpenedAt": "2026-12-27T22:05:35.0833615+00:00"
+        },
+        "0047-281705": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-30",
+          "Time": "16:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:12:38.628226+00:00",
+          "OpenedAt": "2026-12-28T22:12:38.628226+00:00"
+        },
+        "0047-281706": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-30",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:12:38.628226+00:00",
+          "OpenedAt": "2026-12-28T22:12:38.628226+00:00"
+        },
+        "0047-281707": {
+          "Movie": "Dune: Part Three",
+          "Cinema": "City Centre Almaza",
+          "Experience": "IMAX",
+          "Date": "2026-12-30",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:12:38.628226+00:00",
+          "OpenedAt": "2026-12-28T22:12:38.628226+00:00"
         }
       }
     },
@@ -4028,6 +4062,15 @@
       "Watch": "Doomsday at Almaza",
       "Movie": "Avengers: Doomsday",
       "Sessions": 13,
+      "Dates": [
+        "2026-12-30"
+      ]
+    },
+    {
+      "At": "2026-12-28T22:12:38.628226+00:00",
+      "Watch": "Dune IMAX weekend evenings",
+      "Movie": "Dune: Part Three",
+      "Sessions": 3,
       "Dates": [
         "2026-12-30"
       ]
