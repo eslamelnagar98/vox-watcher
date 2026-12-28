@@ -2,6 +2,7 @@
   "Watches": {
     "doomsday-at-almaza": {
       "Dates": [
+        "2026-12-29",
         "2026-12-30"
       ],
       "Sessions": {
@@ -49,6 +50,28 @@
           "FirstSeen": "2026-12-27T22:05:35.0833615+00:00",
           "OpenedAt": "2026-12-27T22:05:35.0833615+00:00"
         },
+        "0047-281787": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "Standard",
+          "Date": "2026-12-30",
+          "Time": "15:45:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-281788": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "Standard",
+          "Date": "2026-12-30",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
         "0047-281811": {
           "Movie": "Avengers: Doomsday",
           "Cinema": "City Centre Almaza",
@@ -82,6 +105,39 @@
           "FirstSeen": "2026-12-27T22:05:35.0833615+00:00",
           "OpenedAt": "2026-12-27T22:05:35.0833615+00:00"
         },
+        "0047-281815": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "Standard",
+          "Date": "2026-12-30",
+          "Time": "15:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-281816": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "Standard",
+          "Date": "2026-12-30",
+          "Time": "19:15:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-281817": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "Standard",
+          "Date": "2026-12-30",
+          "Time": "23:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
         "0047-282133": {
           "Movie": "Avengers: Doomsday",
           "Cinema": "City Centre Almaza",
@@ -114,6 +170,39 @@
           "EverBookable": true,
           "FirstSeen": "2026-12-27T22:05:35.0833615+00:00",
           "OpenedAt": "2026-12-27T22:05:35.0833615+00:00"
+        },
+        "0047-282137": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "GOLD",
+          "Date": "2026-12-30",
+          "Time": "15:15:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-282138": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "GOLD",
+          "Date": "2026-12-30",
+          "Time": "19:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-282139": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "GOLD",
+          "Date": "2026-12-30",
+          "Time": "22:45:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
         },
         "0047-282160": {
           "Movie": "Avengers: Doomsday",
@@ -158,6 +247,61 @@
           "EverBookable": true,
           "FirstSeen": "2026-12-27T22:05:35.0833615+00:00",
           "OpenedAt": "2026-12-27T22:05:35.0833615+00:00"
+        },
+        "0047-282164": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "GOLD",
+          "Date": "2026-12-30",
+          "Time": "12:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-282165": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "GOLD",
+          "Date": "2026-12-30",
+          "Time": "15:45:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-282166": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "GOLD",
+          "Date": "2026-12-30",
+          "Time": "19:30:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-282167": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "GOLD",
+          "Date": "2026-12-30",
+          "Time": "23:15:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
+        },
+        "0047-282194": {
+          "Movie": "Avengers: Doomsday",
+          "Cinema": "City Centre Almaza",
+          "Experience": "Standard",
+          "Date": "2026-12-30",
+          "Time": "20:00:00",
+          "Bookable": true,
+          "EverBookable": true,
+          "FirstSeen": "2026-12-28T22:05:33.9477335+00:00",
+          "OpenedAt": "2026-12-28T22:05:33.9477335+00:00"
         },
         "0047-282197": {
           "Movie": "Avengers: Doomsday",
@@ -3877,6 +4021,15 @@
       "Sessions": 1,
       "Dates": [
         "2026-12-28"
+      ]
+    },
+    {
+      "At": "2026-12-28T22:05:33.9477335+00:00",
+      "Watch": "Doomsday at Almaza",
+      "Movie": "Avengers: Doomsday",
+      "Sessions": 13,
+      "Dates": [
+        "2026-12-30"
       ]
     }
   ],
