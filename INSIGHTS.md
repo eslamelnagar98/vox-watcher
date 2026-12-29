@@ -11,21 +11,22 @@ This file is rebuilt by the watcher. Times are in Africa/Cairo.
 
 ## When does VOX open bookings?
 
-**Most common:** Saturdays, between 00:00 and 23:59 (8 of 32 openings).
+**Most common:** Saturdays, between 00:00 and 23:59 (8 of 33 openings).
 
 Note: the watcher checks about every 2 to 3 minutes, so each time is accurate to a few minutes.
 
 | Day | Openings |
 |---|---|
 | Saturday | 8 |
+| Tuesday | 6 |
 | Wednesday | 6 |
 | Thursday | 5 |
 | Friday | 5 |
-| Tuesday | 5 |
 | Monday | 3 |
 
 | Detected at | Movie | Showtimes opened | For dates |
 |---|---|---|---|
+| Tue 29 Dec 2026 16:25 | Dune: Part Three | 1 | 29 Dec |
 | Tue 29 Dec 2026 12:23 | Avengers: Doomsday | 2 | 29 Dec |
 | Tue 29 Dec 2026 00:12 | Dune: Part Three | 3 | 30 Dec |
 | Tue 29 Dec 2026 00:05 | Avengers: Doomsday | 13 | 30 Dec |
@@ -55,7 +56,6 @@ Note: the watcher checks about every 2 to 3 minutes, so each time is accurate to
 | Fri 27 Nov 2026 03:45 | Avengers: Doomsday | 9 | 17 Dec, 18 Dec, 19 Dec, 20 Dec |
 | Fri 27 Nov 2026 02:27 | Avengers: Doomsday | 17 | 17 Dec, 18 Dec, 19 Dec |
 | Fri 27 Nov 2026 02:20 | Avengers: Doomsday | 24 | 20 Dec, 21 Dec, 22 Dec, 23 Dec |
-| Thu 26 Nov 2026 20:48 | Dune: Part Three | 7 | 17 Dec, 18 Dec, 19 Dec, 20 Dec, 21 Dec, 22 Dec, 23 Dec |
 
 ## How fast do showtimes sell out?
 
