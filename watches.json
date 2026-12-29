@@ -2,33 +2,5 @@
   "site": "https://egy.voxcinemas.com",
   "timeZone": "Africa/Cairo",
   "announceNewMovies": false,
-  "watches": [
-    {
-      "name": "Dune IMAX weekend evenings",
-      "enabled": true,
-      "cinemas": [
-        "city-centre-almaza"
-      ],
-      "movies": [
-        "dune-part-three"
-      ],
-      "dates": {
-        "from": "2026-12-24",
-        "to": "2027-01-15"
-      },
-      "daysOfWeek": [],
-      "experiences": [
-        "IMAX"
-      ],
-      "time": {
-        "after": "15:00"
-      },
-      "alerts": {
-        "bookingOpened": true,
-        "seatsReturned": true,
-        "newShowtimes": true,
-        "soldOut": false
-      }
-    }
-  ]
+  "watches": []
 }
