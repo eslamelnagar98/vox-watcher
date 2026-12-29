@@ -25,7 +25,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `a-mouse-hunt-for-christmas` | A Mouse Hunt For Christmas |
 | `avengers-doomsday` | Avengers: Doomsday |
 | `avengers-doomsday-infinity-vision` | Avengers: Doomsday (Infinity Vision) |
-| `bts-world-tour-arirang-in-jakarta-live-viewing` | BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING |
 | `dune-part-three` | Dune: Part Three |
 | `hexed` | Hexed |
 | `jumanji-open-world` | Jumanji: Open World |
