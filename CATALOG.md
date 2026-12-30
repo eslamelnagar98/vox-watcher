@@ -22,7 +22,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `the-angry-birds-movie-3-arabic` | (Arabic) The Angry Birds Movie 3 |
 | `wala-kan-ala-el-bal-arabic` | (Arabic) Wala Kan Ala El-Bal |
 | `king-hindi` | (Hindi) King |
-| `a-mouse-hunt-for-christmas` | A Mouse Hunt For Christmas |
 | `avengers-doomsday` | Avengers: Doomsday |
 | `avengers-doomsday-infinity-vision` | Avengers: Doomsday (Infinity Vision) |
 | `dune-part-three` | Dune: Part Three |
