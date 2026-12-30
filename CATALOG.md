@@ -14,7 +14,6 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 
 | Slug | Title |
 |---|---|
-| `al-deif-11-arabic` | (Arabic) Al Deif 11 |
 | `hadoota-arabic` | (Arabic) Hadoota |
 | `lela-bazit-khalis-arabic` | (Arabic) Lela Bazit Khalis |
 | `mamsous-arabic` | (Arabic) Mamsous |

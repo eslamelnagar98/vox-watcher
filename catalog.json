@@ -16,10 +16,6 @@
   ],
   "Movies": [
     {
-      "Slug": "al-deif-11-arabic",
-      "Name": "(Arabic) Al Deif 11"
-    },
-    {
       "Slug": "hadoota-arabic",
       "Name": "(Arabic) Hadoota"
     },
