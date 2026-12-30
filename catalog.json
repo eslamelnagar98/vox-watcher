@@ -28,6 +28,10 @@
       "Name": "(Arabic) Mamsous"
     },
     {
+      "Slug": "matloub-3a2eleyain-arabic",
+      "Name": "(Arabic) Matloub 3a2eleyain"
+    },
+    {
       "Slug": "wala-kan-ala-el-bal-arabic",
       "Name": "(Arabic) Wala Kan Ala El-Bal"
     },
@@ -54,6 +58,18 @@
     {
       "Slug": "jumanji-open-world",
       "Name": "Jumanji: Open World"
+    },
+    {
+      "Slug": "monster-mia",
+      "Name": "Monster Mia"
+    },
+    {
+      "Slug": "pendulum",
+      "Name": "Pendulum"
+    },
+    {
+      "Slug": "scorpion",
+      "Name": "Scorpion"
     },
     {
       "Slug": "the-angry-birds-movie-3",

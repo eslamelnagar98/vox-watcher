@@ -17,6 +17,7 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `hadoota-arabic` | (Arabic) Hadoota |
 | `lela-bazit-khalis-arabic` | (Arabic) Lela Bazit Khalis |
 | `mamsous-arabic` | (Arabic) Mamsous |
+| `matloub-3a2eleyain-arabic` | (Arabic) Matloub 3a2eleyain |
 | `wala-kan-ala-el-bal-arabic` | (Arabic) Wala Kan Ala El-Bal |
 | `king-hindi` | (Hindi) King |
 | `avengers-doomsday` | Avengers: Doomsday |
@@ -24,5 +25,8 @@ Copy these slugs into `watches.json`. Source: https://egy.voxcinemas.com/showtim
 | `dune-part-three` | Dune: Part Three |
 | `hexed` | Hexed |
 | `jumanji-open-world` | Jumanji: Open World |
+| `monster-mia` | Monster Mia |
+| `pendulum` | Pendulum |
+| `scorpion` | Scorpion |
 | `the-angry-birds-movie-3` | The Angry Birds Movie 3 |
 | `the-hunger-games-sunrise-on-the-reaping` | The Hunger Games: Sunrise on the Reaping |
